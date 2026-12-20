@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VibeNest | Connect. Share. Belong.</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<div class="app-container">
+
+    <aside class="sidebar">
+        <h1 class="logo">VibeNest<span>.</span></h1>
+        <p class="sidebar-tagline">Your space. Your people.</p>
+
+        <nav>
+            <a href="/" class="active">🏠 Home</a>
+            <a href="#">🔍 Explore</a>
+            <a href="#">👤 Profile</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Connect. Share. Belong. 💜</p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="top-header">
+            <div>
+                <p class="eyebrow">YOUR COMMUNITY</p>
+                <h2>Home Feed</h2>
+            </div>
+            <div class="user-icon">👤</div>
+        </header>
+
+        <section class="create-post">
+            <h3>Share your vibe ✨</h3>
+            <p class="section-description">
+                What's happening in your world?
+            </p>
+
+            <form id="postForm">
+                <textarea
+                    id="postContent"
+                    placeholder="Write something worth sharing..."
+                    maxlength="1000"
+                    required
+                ></textarea>
+
+                <div class="post-form-footer">
+                    <small>Share your thoughts with the community.</small>
+                    <button type="submit">Create Post ↗</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="feed">
+            <div class="feed-heading">
+                <div>
+                    <p class="eyebrow">COMMUNITY UPDATES</p>
+                    <h3 id="feedTitle">Latest Posts</h3>
+                </div>
+            </div>
+
+            <div id="exploreTools" class="explore-tools" hidden>
+                <input
+                    type="search"
+                    id="exploreSearch"
+                    placeholder="Search posts or usernames..."
+                >
+
+                <select id="exploreSort">
+                    <option value="recent">Most Recent</option>
+                    <option value="popular">Most Popular</option>
+                </select>
+            </div>
+
+            <div id="postsContainer">
+                <p class="empty-message">Loading your feed...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <aside class="right-sidebar">
+        <section class="welcome-card">
+            <div class="welcome-icon">💜</div>
+            <h3>Welcome to VibeNest</h3>
+            <p>A little space to share ideas, meet people and build connections.</p>
+        </section>
+
+        <section class="suggestions">
+            <h3>People to Follow</h3>
+            <p>Loading suggestions...</p>
+        </section>
+    </aside>
+
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
